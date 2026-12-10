@@ -38,7 +38,12 @@ public class Robot {
     }
 
     private static int inputCommand() {
-        System.out.println("Введи комаду: \n1 - пойти вниз, \n2 - пойти вверх, \n3 - пойти направо, \n4 - пойти налево, \n5 - печать текущих координат, \n6 - Выход");
+        System.out.println("Введи комаду: \n1 - пойти вниз, "
+                + "\n2 - пойти вверх, "
+                + "\n3 - пойти направо, "
+                + "\n4 - пойти налево, "
+                + "\n5 - печать текущих координат, "
+                + "\n6 - Выход");
         return new Scanner(System.in).nextInt();
     }
 
